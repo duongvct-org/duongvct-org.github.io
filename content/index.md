@@ -79,7 +79,7 @@
   <ol class="project-list" aria-label="Projects">
     <li>
       <div class="title">
-        <span class="date">2025 — 2026</span>
+        <span class="date">September 2026 - December 2026</span>
         <a href="https://github.com/PTIT-DTL-Project?tab=repositories">Web Grading System</a>
       </div>
       <div class="meta">
