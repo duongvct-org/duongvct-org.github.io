@@ -79,6 +79,28 @@
   <ol class="project-list" aria-label="Projects">
     <li>
       <div class="title">
+        <span class="date">2025 — 2026</span>
+        <a href="https://github.com/PTIT-DTL-Project?tab=repositories">Web Grading System</a>
+      </div>
+      <div class="meta">
+        <span class="authors">Author: Duong Vu Cong Tuan, Hoang Van Khuyen</span>
+        <p class="description">
+          Built the non-AI side of a full-stack automated grading platform for programming courses: course and assignment management, submission and grading workflows using isolated Docker sandbox to run students' submissions. Deploy the system using Kubernetes and Helm. Observability with Grafana, Tempo and Prometheus
+        </p>
+        <div class="meta">
+          <a class="skill">Java</a>
+          <a class="skill">Spring Boot</a>
+          <a class="skill">PostgreSQL</a>
+          <a class="skill">Kafka</a>
+          <a class="skill">Tempo</a>
+          <a class="skill">Kubernetes</a>
+          <a class="skill">Helm</a>
+          <a class="skill">ArgoCD</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="title">
         <span class="date">January 2026 - January 2026</span>
         <a href="https://github.com/vucongtuanduong/codecrafters-shell-go1">
           Shell implementation from scratch in Go
