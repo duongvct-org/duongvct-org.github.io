@@ -85,7 +85,7 @@
       <div class="meta">
         <span class="authors">Author: Duong Vu Cong Tuan, Hoang Van Khuyen</span>
         <p class="description">
-          Built the non-AI side of a full-stack automated grading platform for programming courses: course and assignment management, submission and grading workflows using isolated Docker sandbox to run students' submissions. Deploy the system using Kubernetes and Helm. Observability with Grafana, Tempo and Prometheus
+          Built the core backend and infrastructure for a full-stack automated grading platform for web programming courses, designing grading workflows powered by isolated Docker sandboxes to safely execute student submissions. Deployed the system on Kubernetes with Helm, automated GitOps CI/CD pipelines using GitHub Actions and Argo CD, and implemented full-stack observability with Prometheus, Grafana, and Tempo.
         </p>
         <div class="meta">
           <a class="skill">Java</a>
